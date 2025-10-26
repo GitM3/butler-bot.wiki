@@ -90,7 +90,7 @@ Goal: Provide reliable hardware platform, motor control, and tray mechanism.
 1. Hardware responds to trajectory commands.
 2. Tray actuation tested for stability.
 
-## 5. Voice Recognition (Aiko)
+## 5. Voice Recognition (Aika)
 Goal: Implement voice activation for initiating robot approach sequence.
 
 ### Tasks:
@@ -112,7 +112,7 @@ Goal: Implement voice activation for initiating robot approach sequence.
 
 Date | Milestone | Modules Involved | Goal
 -- | -- | -- | --
-Nov 20 | Voice trigger functional | Aiko + Zander | Voice → Target detection
+Nov 20 | Voice trigger functional | Aika + Zander | Voice → Target detection
 Nov 25 | Detection-to-trajectory link | Zander + Yuuki | Target tracking feeds motion planning
 Nov 30 | Obstacle avoidance integrated | Shige + Yuuki | Navigation respects dynamic obstacles
 Dec 5 | Full robot motion test | Yuuki + Sasaki | Moves to static target reliably
